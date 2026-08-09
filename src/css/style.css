@@ -170,6 +170,7 @@ main {
 
 /* Loader */
 .loader {
+  display: block;
   margin: 40px auto 0;
   text-align: center;
   font-size: 15px;
